@@ -10,3 +10,8 @@ vi /etc/my.cnf
 ```shell
 secure-file-priv = ""
 ```
+
+## tips
+
+* CSV Export
+  * https://qiita.com/kiyodori/items/7281a5bdcfbcbbe03c68
