@@ -11,5 +11,5 @@ Microsoft SQL Server is very powerful DBMS engine that cost performance per quer
 
 # Tips
 
-* Using "from openrowset"
+* Call file or other server using "from openrowset"
   * https://docs.microsoft.com/ja-jp/sql/relational-databases/query-processing-architecture-guide?view=sql-server-2017
