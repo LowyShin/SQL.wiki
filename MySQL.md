@@ -1,6 +1,7 @@
 
 ## my.cnf
+
+* for export to csv on SQL or mysqldump
 ```shell
-# for export to csv on SQL or mysqldump
 secure-file-priv = ""
 ```
